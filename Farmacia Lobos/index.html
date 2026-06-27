@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmacia Lobos</title>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="./CSS/custom-style.css">
+</head>
+<body style="background-color: #f1f1f1;">
+
+	<nav class="navbar navbar-expand-lg navbar-dark bg-success">
+        <div class="container">
+			<img class="Logo" src="./Imagenes/LogoFarmacia.png" alt="Logo Farmacia Lobos" width="70" height="70" class="d-inline-block align-top" loading="lazy" style="margin-right: 40px; margin-left: 20px;">
+            <a class="navbar-brand" src="./Imagenes/LogoFarmacia.png" href="#">Farmacia Lobos</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item active">
+                        <a class="nav-link" href="Paginas/AcercaDe.html">Acerca de<span class="sr-only"></span></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Paginas/Contacto.html">Contactanos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Paginas/Ubicacion.html">Ubicación</a>
+                    </li>
+					<li class="nav-item">
+                        <a class="nav-link" href="#masvendidos">Más Vendidos</a>
+                    </li>
+					<li class="nav-item">
+                        <a class="nav-link" href="#ofertas">Ofertas</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+	</nav>
+
+		<div id="myCarousel" class="carousel slide" data-bs-ride="carousel">
+			<div class="carousel-inner">
+				<div class="carousel-item active">
+				<img class="d-block d-md-none w-100" src="./Imagenes/imagen1chica.jpg" alt="Primera imagen en pantalla pequeña">
+				<img class="d-none d-md-block w-100" src="./Imagenes/imagen1grande.jpg" alt="Primera imagen en pantalla grande">
+				</div>
+				<div class="carousel-item">
+				<img class="d-block d-md-none w-100" src="./Imagenes/imagen2chica.jpg" alt="Segunda imagen en pantalla pequeña">
+				<img class="d-none d-md-block w-100" src="./Imagenes/imagen2grande.jpg" alt="Segunda imagen en pantalla grande">
+				</div>
+				<div class="carousel-item">
+				<img class="d-block d-md-none w-100" src="./Imagenes/imagen3chica.jpg" alt="Tercera imagen en pantalla pequeña">
+				<img class="d-none d-md-block w-100" src="./Imagenes/imagen3grande.jpg" alt="Tercera imagen en pantalla grande">
+				</div>
+				<!-- <div class="carousel-item">
+				<img class="d-block d-md-none w-100" src="./Imagenes/imagen4chica.jpg" alt="Cuarta imagen en pantalla pequeña">
+				<img class="d-none d-md-block w-100" src="./Imagenes/imagen4grande.jpg" alt="Cuarta imagen en pantalla grande">
+				</div> -->
+				<div class="carousel-item">
+				<img class="d-block d-md-none w-100" src="./Imagenes/imagen5chica.jpg" alt="Quinta imagen en pantalla pequeña">
+				<img class="d-none d-md-block w-100" src="./Imagenes/imagen5grande.jpg" alt="Quinta imagen en pantalla grande">
+				</div>
+				<div class="carousel-item">
+				<img class="d-block d-md-none w-100" src="./Imagenes/imagen6chica.jpg" alt="Sexta imagen en pantalla pequeña">
+				<img class="d-none d-md-block w-100" src="./Imagenes/imagen6grande.jpg" alt="Sexta imagen en pantalla grande">
+				</div>
+				<div class="carousel-item">
+				<img class="d-block d-md-none w-100" src="./Imagenes/imagen7chica.jpg" alt="Septima imagen en pantalla pequeña">
+				<img class="d-none d-md-block w-100" src="./Imagenes/imagen7grande.jpg" alt="Septima imagen en pantalla grande">
+				</div>
+			</div>
+			<a class="carousel-control-prev" href="#myCarousel" role="button" data-bs-slide="prev">
+				<span class="carousel-control-prev-icon" aria-hidden="true"></span>
+				<span class="visually-hidden">Anterior</span>
+			</a>
+			<a class="carousel-control-next" href="#myCarousel" role="button" data-bs-slide="next">
+				<span class="carousel-control-next-icon" aria-hidden="true"></span>
+				<span class="visually-hidden">Siguiente</span>
+			</a>
+		</div>
+
+			<div id="containerMedio" class="container">
+				<div class="row py-3">
+				  <div class="col-xs-12 col-sm-6 col-md-4 pd-h-sm">
+					<div class="rounded-box">
+						<p> <img src="./Imagenes/tarjetaslogo.png" alt="Logo tarjetas" class="img-fluid mb-3"> 3 Cuotas sin interés en todos los productos</p>
+					</div>
+				  </div>
+				  <div class="col-xs-12 col-sm-6 col-md-4 pd-h-sm">
+					<div class="rounded-box bg-white">
+						<a href="https://api.whatsapp.com/send/?phone=+5492227623343&amp;text=Hola+FarmaciaLobos%2C+quiero+hacer+un+pedido&amp;app_absent=0" style="color: inherit; text-decoration: none;">
+							<p><img src="./Imagenes/wsplogo.png" alt="Logo 2" class="img-fluid mb-3"> Hacé tu pedido por wsp</p>
+						</a>						
+					</div>
+				  </div>
+				  <div class="col-xs-12 col-sm-6 col-md-4 pd-h-sm">
+					<div class="rounded-box">
+						<p><img src="./Imagenes/envioslogo.png" alt="Logo 3" class="img-fluid mb-3"> Envío Gratis en compras superiores a $12.000 </p>
+					</div>
+				  </div>
+				</div>
+			</div>
+
+			<div class="d-flex justify-content-center"><img class="d-lg-block d-none w-90" src="./Imagenes/banerlargo40.jpg"></div>
+			<div class="col d-lg-none w-100 d-flex justify-content-center"><img src="./Imagenes/banercorto40.jpg"></div>
+
+			<div class="container py-3">
+				<h2 id="masvendidos" style="color: rgba(0,0,0,0.75);">Los más vendidos</h2>
+				<div class="row d-flex justify-content-around">
+
+				  <div class="col-lg-4 col-md-6">
+					<div class="producto bg-white">
+						<a style="color: inherit; text-decoration: none;" href="./Paginas/Producto1.html">
+						<img class="imagen1" src="./Imagenes/Producto1imagen1.jpg" alt="Producto 1Img1">
+					  <h3>Sérum Rellenador L'Oreal París Ácido Hialurónico</h3></a>
+					  <div class="texto d-md-block d-none" style="text-align: justify ;">
+					  <p>Primera semana: la piel luce radiante, rellenada y firme.</p>
+					  <p>Segunda semana: las líneas de expresión se reducen un 19%, las arrugas un 14%.</p>	
+					  <p>Cuarta semana: finalmente, las líneas de expresión se reducen un 40% y las arrugas un 31%.</p>
+					</div>
+					  <p style="color: green; font-size: x-large;"> $11.758,00</p>
+					  <button class="btn btn-success">Agregar al carrito</button>
+					</div>
+				  </div>
+				  
+				  <div class="col-lg-4 col-md-6">
+					<div class="producto bg-white">
+						<a style="color: inherit; text-decoration: none;" href="./Paginas/Producto2.html">
+						<img class="imagen1" src="./Imagenes/producto2.jpg" alt="Producto 1Img1">  
+					  <h3>Protector Solar Eucerin Oil Control Sun Gel Fps 50</h3></a>
+					  <div class="texto d-md-block d-none">
+					  <p>Previene el fotoenvejecimiento.</p>
+					  <p>Crema para el rostro de fórmula ligera y antibrillo.</p>	
+					  <p>Acabado mate y duradero por 8 horas.</p>
+					  <p>Ofrece FPS 50 y protección UVA.</p>
+					  <p>Ideal para piel propensa al acné o impurezas.</p>
+					</div>
+					  <p style="color: green; font-size: x-large;"> $5.014,12</p>
+					  <button class="btn btn-success">Agregar al carrito</button>
+					</div>
+				  </div>
+
+				  <div class="col-lg-4 d-lg-block d-none">
+					<div class="producto bg-white">
+						<a style="color: inherit; text-decoration: none;" href="./Paginas/Producto3.html">
+						<img class="imagen1" src="./Imagenes/producto3.jpg" alt="Producto 1Img1">  
+					  <h3>Máscara de Pestañas Maybelline Lash Sensational </h3></a>
+					  <div class="texto d-md-block d-none">
+					  <p>Para una longitud sin límites + volumen redefinido en tus pestañas.</p> 
+					  <p>Ahora, mayor intensidad en tu mirada gracias a sus pigmentos ultra negros.</p>
+					  <p>¡Ya no tienes que elegir entre longitud, volumen e intensidad!</p>
+					</div>
+					  <p style="color: green; font-size: x-large;"> $14.260,00</p>
+					  <button class="btn btn-success">Agregar al carrito</button>
+					</div>
+				  </div>
+				</div>
+			</div>
+
+
+			<div class="bannerpromos">
+				<div class="container d-flex justify-content-around gap-2">
+					<div class="col d-xl-block d-none order-3"><img width="600" height="300" src="./Imagenes/ExcellenceCreme_600x300.jpg" alt="Aveno black 600x300"></div>
+					<div class="col d-flex justify-content-center order-1"><img width="300px" height="300px" src="./Imagenes/banner-atomo_40off.jpg" alt="Hipoglos black 300x300"></div>
+					<div><img class="col d-sm-block d-none order-2" width="300px" height="300px" src="./Imagenes/banner-suerox_2da80off.jpg" alt="Banner nivea black 2x1"></div>
+				</div>
+			</div>
+
+			<div class="container py-3">
+				<h2 id="ofertas" style="color: rgba(0,0,0,0.75);">Últimas ofertas</h2>
+				<div class="row d-flex justify-content-around">
+
+					<div class="col-lg-4 col-md-6">
+						<div class="producto bg-white">
+							<a style="color: inherit; text-decoration: none;" href="./Paginas/Producto4.html">
+							<img class="imagen1" src="./Imagenes/producto4.jpg" alt="Producto 4">  
+						  <h3>Crema Facial Neutrogena Hydro Boost Water Gel Refil</h3></a>
+						  <div class="texto d-md-block d-none">
+						  <p>El hidratante facial NEUTROGENA® HYDRO BOOST® Water Gel combina la hidratación intensa durante 48 horas con el exclusivo gel refrescante.</p>
+						  <p>Con ácido hialurónico, estimula la renovación de la piel y ayuda a restablecer los niveles saludables de agua, fortaleciendo su barrera natural.</p>	
+						</div>
+							<div class="d-flex justify-content-center gap-4 d-flex align-items-center">
+						  <p>Precio oferta:</p><p style="color: green; font-size: x-large;"> $5.014,12</p>
+						</div>
+							<div class="d-flex justify-content-center gap-4 d-flex align-items-center">
+						  <p>Precio regular:</p><p style="color: red; font-size: large;"> <strike>$6.685,50</strike></p>
+							</div>
+						  <button class="btn btn-success">Agregar al carrito</button>
+						</div>
+					  </div>
+					  
+					  <div class="col-lg-4 col-md-6">
+						<div class="producto bg-white">
+							
+							<a style="color: inherit; text-decoration: none;" href="./Paginas/Producto5.html">
+							<img class="imagen1" src="./Imagenes/producto5.jpg" alt="Producto 5">
+							<h3>Protector Solar Dermaglós Emulsión Fps 30</h3></a>
+						  <div class="texto d-md-block d-none">
+						  <p>Protector Dermaglós Solar FPS 30 y UVA UVB Hidrata y nutre la piel x 250 ml.</p>
+						  <p>Ideal para pieles sensibles. Resistente al agua.</p>	
+						  <p>Recomendado a partir de los 3 años. Libre de gluten, apto para celíacos </p>
+						</div>
+						<div class="d-flex justify-content-center gap-4 d-flex align-items-center">
+						  <p>Precio oferta:</p><p style="color: green; font-size: x-large;"> $6.966,00</p>
+						</div>
+						<div class="d-flex justify-content-center gap-4 d-flex align-items-center">
+						  <p>Precio regular:</p><p style="color: red; font-size: large;"> <strike>$9.288,00</strike></p>
+						</div>
+						  <button class="btn btn-success">Agregar al carrito</button>
+						</div>
+					  </div>
+	
+					  <div class="col-lg-4 d-lg-block d-none">
+						<div class="producto bg-white">
+							<a style="color: inherit; text-decoration: none;" href="./Paginas/Producto6.html">
+							<img class="imagen1" src="./Imagenes/producto6.jpg" alt="Producto 6">
+						  <h3>Kit Elvive Óleo Extraordinario</h3></a>
+						  <div class="texto d-md-block d-none">
+							<p>Una textura increíble, ligera, alquimia única de 6 extractos de óleos de flores preciosas, que logra una metamorfosis en cualquier tipo de cabello.</p>
+						  	<p>Dosis exacta de nutrición desde la raíz.</p>
+						  	<p>Suavidad infinita. Brillo excepcional.</p>	
+							<p>Resultados desde el primer uso.</p>
+						</div>
+						<div class="d-flex justify-content-center gap-4 d-flex align-items-center">
+						  <p>Precio oferta: </p><p style="color: green; font-size: x-large;"> $11.758,00</p>
+						</div>
+						<div class="d-flex justify-content-center gap-4 d-flex align-items-center">
+						  <p>Precio regular: </p><p style="color: red; font-size: large;"> <strike>$13.167,00</strike></p>
+						</div>
+						  <button class="btn btn-success">Agregar al carrito</button>
+						</div>
+					  </div>
+				</div>
+			</div>
+			  <div class="Espacio" style="height: 100px;"></div>
+
+			  <div class="bannerpromos2">
+				<div class="container d-flex justify-content-around gap-2">
+				 	<div class="col d-xl-block d-none"> <img width="600" height="300" src="./Imagenes/aveno_black_600x300.jpg" alt="Aveno black 600x300"></div>
+				 	<div class="col d-flex justify-content-center"><img width="300px" height="300px" src="./Imagenes/hipoglos_black_300x300.jpg" alt="Hipoglos black 300x300"></div>
+					<div><img class="col d-sm-block d-none" width="300px" height="300px" src="./Imagenes/banner-nivea_black_2x1.jpg" alt="Banner nivea black 2x1"></div>
+				</div>
+			  </div>
+
+			  <div class="container py-3">
+				<h2 style="color: rgba(0,0,0,0.75);">Productos en Venta</h2>
+				<div class="row d-flex justify-content-around">
+
+					<div class="col-lg-4 col-md-6">
+						<div class="producto bg-white" style="height: 750px;">
+							<a style="color: inherit; text-decoration: none;" href="./Paginas/Producto7.html">
+							<img class="imagen1" src="./Imagenes/producto7.jpg" alt="Producto 7">  
+						  <h3>Desodorante Antitranspirante Dove Men Care Cuidado Total en Aerosol 150 ml</h3></a>
+						  <div class="texto d-md-block d-none">
+						  <p>El desodorante antitranspirante Dove Men Care Cuidado Total es potente contra la transpiración, no contra tu piel.</p>
+						  <p>Te otorgan 48 horas de protección contra la transpiración.</p>	
+						  <p>Este antitranspirante masculino, contiene una fórmula 100 % libre de alcohol.</p>
+						</div>
+						  <p style="color: green; font-size: x-large;"> $899,25</p>
+						  <button class="btn btn-success">Agregar al carrito</button>
+						</div>
+					  </div>
+					  
+					  <div class="col-lg-4 d-lg-block d-none">
+						<div class="producto bg-white" style="height: 750px;">
+							<a style="color: inherit; text-decoration: none;" href="./Paginas/Producto8.html">
+							<img class="imagen1" src="./Imagenes/producto8.jpg" alt="Producto 8">  
+						  <h3>Pañales Pampers Baby Dry Hipoalergénico Hiperpack</h3></a>
+						  <div class="texto d-md-block d-none">
+						  <p>Los pañales Pampers Baby Dry para bebés cuentan con un material absorbente para ayudar a mantener la humedad y el desorden lejos de la piel delicada.</p>
+						  <p>Ofrecen una parte trasera acolchada y cierres superpuestos suaves para ayudar a garantizar un ajuste cómodo.</p>
+						</div>
+						  <p style="color: green; font-size: x-large;"> $14.075,50</p>
+						  <button class="btn btn-success">Agregar al carrito</button>
+						</div>
+					  </div>
+	
+					  <div class="col-lg-4 col-md-6">
+						<div class="producto bg-white" style="height: 750px;">
+							<a style="color: inherit; text-decoration: none;" href="./Paginas/Producto9.html">
+							<img class="imagen1" src="./Imagenes/producto9.jpg" alt="Producto 9">  
+						  <h3>EDP Las Pepas Mito x 100 ml</h3></a>
+						  <div class="texto d-md-block d-none">
+						  <p>Érase una vez, una diosa llamada Pepa, que paseaba por el bosque recolectando frutos y flores poniendo especial atención en sus olores.</p>
+						  <p>Recogió lima, melón y durazno, pasando por violeta, frambuesa y cardamomo.</p>	
+						  <p>Al final de su recorrido agregó ámbar, vainilla y musgo.</p>
+						  <p>Creó así una fragancia muy especial, y se la entregó a sus valientes ninfas para resaltar la dulzura y fortaleza de todas ellas.</p>
+						</div>
+						  <p style="color: green; font-size: x-large;"> $15.352,70</p>
+						  <button class="btn btn-success">Agregar al carrito</button>
+						</div>
+					  </div>
+				</div>
+			</div>
+
+			  <div class="Espacio" style="padding-top: 50px; padding-bottom: 30px; padding-left: 50px; color: rgba(0,0,0,0.75);"><h3> Marcas destacadas</h3></div>
+
+			<div class="slider">
+				<div class="slide-track">
+					<div class="slide">
+						<img src="./Imagenes/cetaphil_300x200.jpg"/>
+					</div>
+					<div class="slide">
+						<img src="./Imagenes/logo-eucerin_300x200.jpg"/>
+					</div>
+					<div class="slide">
+						<img src="./Imagenes/logo-vichy_300x200.jpg"/>
+					</div>
+					<div class="slide">
+						<img src="./Imagenes/logo_aspen_300x200.jpg"/>
+					</div>
+					<div class="slide">
+						<img src="./Imagenes/Logo_bagovit_300x200.jpg"/>
+					</div>
+					<div class="slide">
+						<img src="./Imagenes/logo_bellissima_300x200.jpg"/>
+					</div>
+					<div class="slide">
+						<img src="./Imagenes/Logo_cicatricure_300x200.jpg"/>
+					</div>
+					<div class="slide">
+						<img src="./Imagenes/Logo_dermaglos_300x200.jpg"/>
+					</div>
+					<div class="slide">
+						<img src="./Imagenes/Logo_dove_300x200.jpg"/>
+					</div>
+					<div class="slide">
+						<img src="./Imagenes/logo_ensure_300x200.jpg"/>
+					</div>
+					<div class="slide">
+						<img src="./Imagenes/Logo_isdin_300x200.jpg"/>
+					</div>
+					<div class="slide">
+						<img src="./Imagenes/logo_loreal_300x200.jpg"/>
+					</div>
+					<div class="slide">
+						<img src="./Imagenes/logo_LRP_300x200.jpg"/>
+					</div>
+					<div class="slide">
+						<img src="./Imagenes/Logo_maybelline_300x200.jpg"/>
+					</div>
+					<div class="slide">
+						<img src="./Imagenes/Logo_nivea_300x200.jpg"/>
+					</div>
+					<div class="slide">
+						<img src="./Imagenes/logo_paco-rabanne_300x200.jpg"/>
+					</div>
+					<div class="slide">
+						<img src="./Imagenes/logo_philips-avent_300x200.jpg"/>
+					</div>
+					<div class="slide">
+						<img src="./Imagenes/Logo_satial_300x200.jpg"/>
+					</div>
+					<div class="slide">
+						<img src="./Imagenes/logo_sta-nutrition_300x200.jpg"/>
+					</div>
+					<div class="slide">
+						<img src="./Imagenes/Logo_tio_nacho_300x200.jpg"/>
+					</div>
+					<div class="slide">
+						<img src="./Imagenes/logo_trb_300x200.jpg"/>
+					</div>
+				</div>
+			</div>
+
+	<div class="Espacio" style="height: 150px;"></div>
+
+	<script src="https://code.jquery.com/jquery.js"></script>
+	<script type="text/javascript" src="js/bootstrap.bundle.min.js"></script>
+
+</body>
+    <footer>
+		<div class="footer-container bg-success">
+		  <div class="left-section">
+			<a href="Paginas/Contacto.html"><p>Contactos</p></a>
+		  </div>
+		  <img src="./Imagenes/LogoFarmaciaSinborde.png" alt="Logo Farmacia Lobos" width="40" height="40" class="d-inline-block" loading="lazy" style="margin-right: 20px;">
+		  <div class="right-section">
+			<p>Desarrollo Inc. 2023</p>
+		  </div>
+		</div>
+	  </footer>
+</html>

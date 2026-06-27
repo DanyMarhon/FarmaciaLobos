@@ -1,0 +1,155 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    position: relative;
+    transition: border-radius 0.3s;
+}
+
+nav a:hover {
+    background-color: rgba(12, 83, 18, 0.171);
+    box-shadow: 0 0 10px rgba(12, 83, 18, 0.171);
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+footer {
+    position: fixed;
+    bottom: 0%;
+    left: 0%;
+    right: 0%;
+    width: 100%;
+}
+  
+.footer-container {
+    display: flex;
+    bottom: 0%;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+  
+.left-section {
+    flex-grow: 1;
+}
+
+.left-section p {
+    margin: 0;
+}
+
+.left-section a {
+    text-decoration: none;
+    color: white;
+}
+  
+.right-section p {
+    margin: 0;
+    color: white;
+}
+
+.AcercaDePagina {
+    margin-top: 5%;
+    margin-left: 4%;
+    font-size: large;
+}
+
+.carousel-item {
+    transition: transform 0.7s ease-in-out;
+}
+
+.rounded-box {
+    border-radius: 15px;
+    border: 1px solid green;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.rounded-box img {
+    height: 40px;
+    width: auto;
+}
+
+
+#containerMedio {
+    font-size: 14px;
+    line-height: 18px;
+    text-align: left;
+    color: rgba(0,0,0,0.70);
+    margin-bottom: 3rem;
+}
+
+.slider {
+    width: auto;
+    height: auto;
+    margin: auto;
+    overflow: hidden;
+}
+
+.slider .slide-track {
+    display: flex;
+    animation: scroll 40s linear infinite;
+    -webkit-animation: scroll 40s linear infinite;
+    width: calc(200px * 14);
+}
+
+.slider .slide {
+    width: 200px;
+}
+
+.slider .slide img {
+    width: 100%;
+}
+
+@keyframes scroll {
+    0% {
+        -webkit-transform: translateX(0);
+        transform: translateX(0);
+    }
+    100% {
+        -webkit-transform: translateX(calc(-200px * 7));
+        transform: translateX(calc(-200px * 7));
+    }
+}
+
+.contenedor {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction:row;
+    padding-left: 50px;
+    color: rgba(0,0,0,0.75);
+  }
+
+  .formulario {
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    padding-left: 0%;
+    padding-right: 5%;
+  }
+
+  .imagen {
+    display: flex;
+    justify-content: right;
+  }
+
+  .producto {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 20px;
+    margin: 10px;
+    text-align: center;
+    width: auto;
+  }
+
+  .producto img {
+    position: relative;
+    width: auto;
+    height: auto;
+    overflow: hidden;
+    max-width: 250px;
+    max-height: 250px;
+    height: auto;
+  }
